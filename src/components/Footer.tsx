@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, Mail, MapPin, Linkedin, Facebook, Twitter, Instagram } from "lucide-react";
 
 export default function Footer() {
@@ -11,17 +12,23 @@ export default function Footer() {
 
                     {/* Company Info */}
                     <div>
-                        <div className="flex flex-col mb-6">
-                            <span className="text-2xl font-bold uppercase tracking-tight text-white font-heading">
-                                SR Industries
-                            </span>
-                            <span className="text-xs text-slate-400 font-medium tracking-widest uppercase">
-                                Tools & Die Manufacturing Co.
-                            </span>
+                        <div className="flex items-center gap-4 mb-6">
+                            <Image src="/sr-logo.jpg" alt="SR Industries Logo" width={72} height={72} className="object-contain bg-white rounded-md p-1" />
+                            <div className="flex flex-col">
+                                <span className="text-2xl font-bold uppercase tracking-tight text-white font-heading">
+                                    SR Industries
+                                </span>
+                                <span className="text-xs text-slate-400 font-medium tracking-widest uppercase mb-1">
+                                    Tools & Die Manufacturing Co.
+                                </span>
+                                <span className="text-xs text-slate-400 font-medium tracking-widest uppercase">
+                                    GSTIN: 29AWKPD9931H1Z5
+                                </span>
+                            </div>
                         </div>
                         <p className="text-sm leading-relaxed mb-6 text-slate-400">
                             Delivering high-precision engineering solutions for global industries.
-                            Specializing in dies, moulds, press tools, and custom components since 2000.
+                            Specializing in dies, moulds, press tools, and custom components since 2010.
                         </p>
                         <div className="flex space-x-4">
                             {[Linkedin, Facebook, Twitter, Instagram].map((Icon, idx) => (
@@ -73,13 +80,13 @@ export default function Footer() {
                             <li className="flex items-start space-x-3">
                                 <MapPin className="h-5 w-5 text-blue-500 shrink-0 mt-0.5" />
                                 <span>
-                                    [Factory Address goes here]<br />
-                                    Industrial Area, City, State - Zip Code
+                                    NO. 107, 2ND CROSS, GOWDANAPALYA,<br />
+                                    SUBRAMANYAPURA POST, BANGALORE - 560061.
                                 </span>
                             </li>
                             <li className="flex items-center space-x-3">
                                 <Phone className="h-5 w-5 text-blue-500 shrink-0" />
-                                <span>[Phone Number]</span>
+                                <span>+91 98804 38052</span>
                             </li>
                             <li className="flex items-center space-x-3">
                                 <Mail className="h-5 w-5 text-blue-500 shrink-0" />

@@ -1,24 +1,18 @@
 import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Products from "@/components/Products";
-import Services from "@/components/Services";
-import Industries from "@/components/Industries";
-import Process from "@/components/Process";
-import Quality from "@/components/Quality";
-import Contact from "@/components/Contact";
+import HomeAboutPreview from "@/components/HomeAboutPreview";
+import HomeCapabilities from "@/components/HomeCapabilities";
+import HomeExpansion from "@/components/HomeExpansion";
+import HomeWhyChooseUs from "@/components/HomeWhyChooseUs";
 
 export default function Home() {
   return (
     <main className="min-h-screen">
       <Hero />
       <div className="space-y-0">
-        <About />
-        <Products />
-        <Services />
-        <Industries />
-        <Process />
-        <Quality />
-        <Contact />
+        <HomeAboutPreview />
+        <HomeCapabilities />
+        <HomeExpansion />
+        <HomeWhyChooseUs />
       </div>
     </main>
   );

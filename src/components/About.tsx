@@ -2,6 +2,7 @@
 
 import { CheckCircle, Zap, Shield, Clock, Users, Ruler } from "lucide-react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const features = [
     {
@@ -38,7 +39,7 @@ export default function About() {
                             About Us
                         </span>
                         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6 font-heading">
-                            Engineering Excellence Since <span className="text-blue-600">20+ Years</span>
+                            Engineering Excellence Since <span className="text-blue-600">15+ Years</span>
                         </h2>
                         <p className="text-slate-600 text-lg leading-relaxed mb-6">
                             We are a leading Tools & Die Manufacturing Company, specializing in high-performance dies, precision components, and custom engineering solutions.
@@ -66,17 +67,19 @@ export default function About() {
                         </div>
                     </div>
 
-                    {/* Visual / Image Placeholder */}
-                    <div className="lg:w-1/2 relative">
-                        <div className="aspect-square rounded-lg bg-slate-200 overflow-hidden relative shadow-xl">
-                            <div className="absolute inset-0 flex items-center justify-center bg-slate-100 text-slate-400">
-                                {/* Placeholder for Factory Image */}
-                                <span className="text-lg font-semibold">[Factory / Machine Image]</span>
-                            </div>
-                            {/* Decorative Elements */}
-                            <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-blue-600 rounded-lg -z-10"></div>
-                            <div className="absolute -top-6 -left-6 w-24 h-24 border-2 border-blue-600 rounded-lg -z-10"></div>
+                    {/* Visual / Image */}
+                    <div className="w-full lg:w-1/2 relative min-h-[400px]">
+                        <div className="absolute inset-0 rounded-lg bg-slate-200 overflow-hidden shadow-xl">
+                            <Image
+                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (2)_converted.webp"
+                                alt="Factory Floor"
+                                fill
+                                className="object-cover"
+                            />
                         </div>
+                        {/* Decorative Elements */}
+                        <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-blue-600 rounded-lg -z-10"></div>
+                        <div className="absolute -top-6 -left-6 w-24 h-24 border-2 border-blue-600 rounded-lg -z-10"></div>
                     </div>
 
                 </div>

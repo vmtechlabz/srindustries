@@ -28,10 +28,10 @@ export default function Contact() {
                                 <div className="ml-4">
                                     <p className="font-medium text-slate-900">Registered Office & Works</p>
                                     <p className="text-slate-600">
-                                        [Add Factory Address Here]<br />
-                                        Industrial Area, Phase II,<br />
-                                        City, State - Zip Code
+                                        NO. 107, 2ND CROSS, GOWDANAPALYA,<br />
+                                        SUBRAMANYAPURA POST, BANGALORE - 560061.
                                     </p>
+                                    <p className="text-slate-600 mt-2 font-medium">GSTIN: 29AWKPD9931H1Z5</p>
                                 </div>
                             </div>
 
@@ -39,7 +39,7 @@ export default function Contact() {
                                 <Phone className="h-6 w-6 text-blue-600 shrink-0" />
                                 <div className="ml-4">
                                     <p className="font-medium text-slate-900">Phone</p>
-                                    <p className="text-slate-600">[+91 Phone Number]</p>
+                                    <p className="text-slate-600">+91 98804 38052</p>
                                 </div>
                             </div>
 
@@ -58,9 +58,18 @@ export default function Contact() {
                             </div>
                         </div>
 
-                        {/* Google Map Placeholder */}
-                        <div className="mt-8 h-64 bg-slate-200 rounded-lg flex items-center justify-center text-slate-500 overflow-hidden">
-                            <span className="font-medium flex items-center gap-2"><MapPin className="h-5 w-5" /> Google Map Integration</span>
+                        {/* Google Map */}
+                        <div className="mt-8 h-64 bg-slate-200 rounded-lg overflow-hidden">
+                            <iframe 
+                                src="https://maps.google.com/maps?q=12.910224,77.5578707&hl=en&z=16&output=embed"
+                                width="100%" 
+                                height="100%" 
+                                style={{ border: 0 }} 
+                                allowFullScreen
+                                loading="lazy" 
+                                referrerPolicy="no-referrer-when-downgrade"
+                                title="Google Map"
+                            ></iframe>
                         </div>
                     </div>
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { CheckSquare, Microscope, Award, FileCheck } from "lucide-react";
+import Image from "next/image";
 
 export default function Quality() {
     return (
@@ -65,11 +66,19 @@ export default function Quality() {
                         </div>
                     </div>
 
-                    {/* Visual / Image Placeholder */}
-                    <div className="lg:w-1/2 order-1 lg:order-2">
-                        <div className="relative rounded-lg bg-slate-900 p-8 shadow-2xl">
-                            <div className="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-blue-600 rounded-full opacity-20 blur-xl"></div>
-                            <div className="relative z-10 border border-slate-700 bg-slate-800/50 backdrop-blur rounded-lg p-8 text-center">
+                    {/* Visual / Image */}
+                    <div className="w-full lg:w-1/2 order-1 lg:order-2 relative min-h-[400px]">
+                        <div className="absolute inset-0 rounded-lg overflow-hidden shadow-2xl">
+                            <Image
+                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (3)_converted.webp"
+                                alt="Quality Inspection"
+                                fill
+                                className="object-cover"
+                            />
+                            <div className="absolute inset-0 bg-slate-900/50 mix-blend-multiply"></div>
+                        </div>
+                        <div className="absolute inset-0 flex items-center justify-center p-8">
+                            <div className="relative z-10 border border-slate-700 bg-slate-900/70 backdrop-blur-md rounded-lg p-8 text-center max-w-sm w-full shadow-2xl">
                                 <CheckSquare className="h-16 w-16 text-green-500 mx-auto mb-4" />
                                 <h3 className="text-2xl font-heading font-bold text-white mb-2">100% Quality Checked</h3>
                                 <p className="text-slate-400">Zero defect policy implementation</p>

@@ -1,14 +1,23 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 
 export default function Hero() {
     return (
         <section className="relative h-screen min-h-[600px] flex items-center justify-center bg-slate-900 text-white overflow-hidden">
-            {/* Background Gradient / Image Placeholder */}
-            <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 z-0">
+            {/* Background Image */}
+            <div className="absolute inset-0 z-0">
+                <Image
+                    src="/Gemini_Generated_Image_li8pnli8pnli8pnl (1)_converted.webp"
+                    alt="Precision Engineering Factory"
+                    fill
+                    className="object-cover opacity-40"
+                    priority
+                />
+                <div className="absolute inset-0 bg-slate-900/80 mix-blend-multiply"></div>
                 <div className="absolute inset-0 opacity-20 bg-[radial-gradient(#ffffff33_1px,transparent_1px)] [background-size:20px_20px]"></div>
             </div>
 
@@ -26,8 +35,8 @@ export default function Hero() {
                         High-Precision <span className="text-blue-500">Tools & Die</span> <br className="hidden md:block" />
                         Manufacturing
                     </h1>
-                    <p className="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed">
-                        Delivering world-class dies, moulds, press tools, jigs, and fixtures with uncompromising accuracy and durability. Trusted by global industries for over 20 years.
+                    <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-10 leading-relaxed drop-shadow-md">
+                        Delivering world-class dies, moulds, press tools, jigs, and fixtures with uncompromising accuracy and durability. Trusted by global industries for over 15 years.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
