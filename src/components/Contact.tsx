@@ -28,8 +28,8 @@ export default function Contact() {
                                 <div className="ml-4">
                                     <p className="font-medium text-slate-900">Registered Office & Works</p>
                                     <p className="text-slate-600">
-                                        NO. 107, 2ND CROSS, GOWDANAPALYA,<br />
-                                        SUBRAMANYAPURA POST, BANGALORE - 560061.
+                                        107, 2nd Cross Street, Gowdanapalya,<br />
+                                        Uttarahalli Hobli, Bengaluru, Karnataka - 560061.
                                     </p>
                                     <p className="text-slate-600 mt-2 font-medium">GSTIN: 29AWKPD9931H1Z5</p>
                                 </div>
@@ -61,7 +61,7 @@ export default function Contact() {
                         {/* Google Map */}
                         <div className="mt-8 h-64 bg-slate-200 rounded-lg overflow-hidden">
                             <iframe 
-                                src="https://maps.google.com/maps?q=12.910224,77.5578707&hl=en&z=16&output=embed"
+                                src="https://maps.google.com/maps?q=107,+2nd+Cross+Street,+Gowdanapalya,+Uttarahalli+Hobli,+Bengaluru,+Karnataka+560061&hl=en&z=16&output=embed"
                                 width="100%" 
                                 height="100%" 
                                 style={{ border: 0 }} 

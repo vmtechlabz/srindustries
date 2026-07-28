@@ -47,7 +47,7 @@ export default function HomeCapabilities() {
                     <div className="order-2 lg:order-1 relative min-h-[300px] md:min-h-[400px]">
                         <div className="absolute inset-0 rounded-lg overflow-hidden shadow-2xl">
                             <Image
-                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (5)_converted.webp"
+                                src="/image5.webp"
                                 alt="CNC Machining"
                                 fill
                                 className="object-cover"

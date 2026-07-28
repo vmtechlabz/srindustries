@@ -70,7 +70,7 @@ export default function Quality() {
                     <div className="w-full lg:w-1/2 order-1 lg:order-2 relative min-h-[400px]">
                         <div className="absolute inset-0 rounded-lg overflow-hidden shadow-2xl">
                             <Image
-                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (3)_converted.webp"
+                                src="/image3.webp"
                                 alt="Quality Inspection"
                                 fill
                                 className="object-cover"

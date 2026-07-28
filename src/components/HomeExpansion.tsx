@@ -43,7 +43,7 @@ export default function HomeExpansion() {
                             className="absolute top-0 left-0 w-3/4 h-[400px] rounded-lg overflow-hidden shadow-2xl z-10 border-4 border-white"
                         >
                             <Image
-                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (6)_converted.webp"
+                                src="/image6.webp"
                                 alt="Expansion Blueprint"
                                 fill
                                 className="object-cover"
@@ -60,7 +60,7 @@ export default function HomeExpansion() {
                             className="absolute bottom-0 right-0 w-3/5 h-[300px] rounded-lg overflow-hidden shadow-2xl z-20 border-4 border-white"
                         >
                             <Image
-                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (8)_converted.webp"
+                                src="/image8.webp"
                                 alt="New Mega Facility Rendering"
                                 fill
                                 className="object-cover"
@@ -77,7 +77,7 @@ export default function HomeExpansion() {
                     {/* Mobile Image Fallback */}
                     <div className="w-full h-[300px] relative rounded-lg overflow-hidden shadow-xl md:hidden">
                          <Image
-                            src="/Gemini_Generated_Image_li8pnli8pnli8pnl (8)_converted.webp"
+                            src="/image8.webp"
                             alt="New Mega Facility Rendering"
                             fill
                             className="object-cover"

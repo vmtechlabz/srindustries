@@ -11,7 +11,7 @@ export default function HomeWhyChooseUs() {
             {/* Background elements */}
             <div className="absolute inset-0 z-0 opacity-10">
                 <Image
-                    src="/Gemini_Generated_Image_li8pnli8pnli8pnl (7)_converted.webp"
+                    src="/image7.webp"
                     alt="Precision Engineering Background"
                     fill
                     className="object-cover"

@@ -71,7 +71,7 @@ export default function About() {
                     <div className="w-full lg:w-1/2 relative min-h-[400px]">
                         <div className="absolute inset-0 rounded-lg bg-slate-200 overflow-hidden shadow-xl">
                             <Image
-                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (2)_converted.webp"
+                                src="/image2.webp"
                                 alt="Factory Floor"
                                 fill
                                 className="object-cover"

@@ -21,7 +21,7 @@ export default function HomeAboutPreview() {
                             className="absolute inset-0 rounded-lg bg-slate-200 overflow-hidden shadow-2xl"
                         >
                             <Image
-                                src="/Gemini_Generated_Image_li8pnli8pnli8pnl (4)_converted.webp"
+                                src="/image4.webp"
                                 alt="Engineering Facility"
                                 fill
                                 className="object-cover"

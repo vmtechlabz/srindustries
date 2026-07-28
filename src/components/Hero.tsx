@@ -11,7 +11,7 @@ export default function Hero() {
             {/* Background Image */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src="/Gemini_Generated_Image_li8pnli8pnli8pnl (1)_converted.webp"
+                    src="/image1.webp"
                     alt="Precision Engineering Factory"
                     fill
                     className="object-cover opacity-40"
